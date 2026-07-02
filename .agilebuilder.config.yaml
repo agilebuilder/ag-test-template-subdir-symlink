@@ -1,0 +1,14 @@
+version: '1.0'
+name: template-subdir-symlink
+source:
+  subdir: "external-link"
+variables:
+  enabled: true
+  delimiter: "%"
+  filePatterns:
+    mode: all
+  inquirerQuestions:
+    - name: projectName
+      type: input
+      required: true
+      default: sym
